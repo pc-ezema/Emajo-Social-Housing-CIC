@@ -154,7 +154,7 @@
             <!-- Left Column: Write-up -->
             <div class="gallery-text">
                 <h2>Our Gallery</h2>
-                <p>Explore some of the moments, projects, and events that define our work at Ability Social Housing. Each image tells a story of community, care, and progress.</p>
+                <p>Explore some of the moments, projects, and events that define our work at {{config('app.name')}}. Each image tells a story of community, care, and progress.</p>
             </div>
 
             <!-- Right Column: Images -->
