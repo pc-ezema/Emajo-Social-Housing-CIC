@@ -63,7 +63,7 @@ class HomePageController extends Controller
         $application = Application::create($validated);
 
         // Send email to admin (or applicant if needed)
-        Mail::to("admin@yourdomain.com")->send(new ApplicationSubmitted($application));
+        Mail::to("info@emajosocialhousing.co.uk")->send(new ApplicationSubmitted($application));
 
         return response()->json(['message' => 'Application submitted successfully']);
     }
@@ -82,7 +82,7 @@ class HomePageController extends Controller
         $contact = ContactMessage::create($validated);
 
         // Send Email
-        Mail::to('admin@example.com')->send(new ContactMessageMail($contact));
+        Mail::to('info@emajosocialhousing.co.uk')->send(new ContactMessageMail($contact));
 
         return response()->json([
             'success' => true,
@@ -123,7 +123,7 @@ class HomePageController extends Controller
         $complaint = Complaint::create($validated);
 
         // Send Email
-        Mail::to('admin@example.com')->send(new ComplaintSubmitted($complaint));
+        Mail::to('info@emajosocialhousing.co.uk')->send(new ComplaintSubmitted($complaint));
 
         return response()->json([
             'success' => true,
