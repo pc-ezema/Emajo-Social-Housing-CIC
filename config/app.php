@@ -15,7 +15,7 @@ return [
 
     'name' => env('APP_NAME', 'Laravel'),
     'email' => 'info@emajosocialhousing.co.uk',
-    'phone' => '07496353714',
+    'phone' => '07300220523',
     'address' => 'Proffit Avenue Coventry CV6 7EP, uk.',
 
     /*
